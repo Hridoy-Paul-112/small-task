@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:rgb(245,245,245);
+    font-family:Arial, Helvetica, sans-serif;
+    color:rgb(30,33,35);
+}
+
+h1{
+    text-align:center;
+    margin-top:20px;
+}
+
+h3{
+    text-align:center;
+    margin:10px 0 20px;
+}
+
+table{
+    margin:0 auto;
+    border-collapse:collapse;
+    text-align:center;
+}
+
+table,
+th,
+td{
+    border:2px solid black;
+}
+
+th,
+td{
+    padding:10px 20px;
+}
+
+thead{
+    background:blue;
+    color:white;
+}
