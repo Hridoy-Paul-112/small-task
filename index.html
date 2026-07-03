@@ -3,42 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form</title>
+    <title>Multimedia Page</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="auth">
-        <h1>Registration Form</h1>
+    <h1>My Multimedia Page</h1>
 
-        <form>
+    <h2>Image</h2>
+    <img src="nature.jpg" alt="Nature" width="500">
 
-            <label for="name">Name</label>
-            <input type="text" id="name" placeholder="Enter your name">
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="Enter your email">
+    <h2>Video</h2>
+    <video width="500" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
 
-            <label for="password">Password</label>
-            <input type="password" id="password" placeholder="Enter your password">
-
-            <label>Gender</label>
-
-            <div class="gender">
-                <input type="radio" id="male" name="gender" value="male">
-                <label for="male">Male</label>
-
-                <input type="radio" id="female" name="gender" value="female">
-                <label for="female">Female</label>
-
-                <input type="radio" id="other" name="gender" value="other">
-                <label for="other">Other</label>
-            </div>
-
-            <button type="submit"><b>Registe</b>r</button>
-
-        </form>
-    </div>
+    <!--https://youtu.be/dECxLXuEafE?si=PstorzwRJ83-0Xpk
+               This is the original YouTube video URL. Here, the Video ID is dECxLXuEafE.
+               If I want to play this video on my website, I need to format the URL like this for any YouTube video:
+               https://www.youtube.com/embed/VIDEO_ID
+    -->
 
 </body>
 </html>
